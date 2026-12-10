@@ -6,7 +6,7 @@ export const perfilEn = {
   "enfoque": "Software, automation and cybersecurity",
   "idiomas": "Native Spanish · Professional fluency in English",
   "sobreMi": "I am a fourth-year Computer Engineering student at Universidad Andrés Bello. I build desktop applications, management systems and computer vision solutions, with an interest in software engineering, automation and cybersecurity. I have experience collaborating on technical projects.",
-  "email": "ceo@beelysports.com",
+  "email": "d.lobosdaz@uandresbello.edu",
   "github": "https://github.com/dlobosd",
   "linkedin": "",
   "contacto": "If you have an opportunity or a project in mind, feel free to email me or explore my work on GitHub.",
@@ -98,6 +98,36 @@ export const perfilEn = {
       "estado": "Under construction"
     },
     {
+      "nombre": "Computer Vision Apple Counter",
+      "categoria": "COMPUTER VISION · APPLIED RESEARCH",
+      "descripcion": "Reproducible system comparing density-map counting models and a general-purpose counter on MinneApple under different annotation budgets. Includes an MVP to support field apple counting.",
+      "tecnologias": [
+        "Python",
+        "PyTorch",
+        "U-Net",
+        "CounTR",
+        "Gradio"
+      ],
+      "imagen": "apple-counter.svg",
+      "url": "https://github.com/dlobosd/apple-counter",
+      "enlaceTexto": "View project ↗"
+    },
+    {
+      "nombre": "Transaction Fraud Detector",
+      "categoria": "DATA SCIENCE · FINANCIAL CYBERSECURITY",
+      "descripcion": "Compares SQL business rules, Isolation Forest and Gradient Boosting on synthetic data. At a 0.5% review budget, Gradient Boosting catches 94% of fraudulent transactions in the test month.",
+      "tecnologias": [
+        "Python",
+        "SQL",
+        "SQLite",
+        "Scikit-learn",
+        "Pandas"
+      ],
+      "imagen": "fraud-detection.svg",
+      "url": "https://github.com/dlobosd/detector-fraude-transacciones-",
+      "enlaceTexto": "View project ↗"
+    },
+    {
       "nombre": "Folio",
       "categoria": "FREE TEMPLATE · 2026",
       "descripcion": "A résumé and portfolio template for students and anyone who wants to showcase their projects. Built with Astro, HTML, CSS and JavaScript; customizable through a data file and deployable to GitHub Pages.",
@@ -126,6 +156,24 @@ export const perfilEn = {
       "periodo": "Pending confirmation",
       "titulo": "EF SET · Results and certificate pending",
       "institucion": "English: professional fluency. Self-assessed C1; certification pending."
+    }
+  ],
+  "certificaciones": [
+    {
+      "nombre": "Fortinet NSE 1, NSE 2 and NSE 3 — Network Security Associate",
+      "emisor": "Fortinet"
+    },
+    {
+      "nombre": "IBM SkillsBuild Cybersecurity Certificate",
+      "emisor": "IBM SkillsBuild"
+    },
+    {
+      "nombre": "Cybersecurity Fundamentals",
+      "emisor": "IBM SkillsBuild"
+    },
+    {
+      "nombre": "Blue Team Junior Analyst Pathway Bundle",
+      "emisor": "Centri"
     }
   ],
   "habilidades": [
