@@ -54,6 +54,38 @@ export const perfil = {
   ],
   "proyectos": [
     {
+      "nombre": "Conteo de manzanas con visión computacional",
+      "categoria": "VISIÓN COMPUTACIONAL · INVESTIGACIÓN APLICADA",
+      "descripcion": "Sistema reproducible que compara modelos de conteo por mapas de densidad y un contador genérico sobre MinneApple con distintos presupuestos de anotación. Incluye un MVP para apoyar el conteo en terreno.",
+      "tecnologias": [
+        "Python",
+        "PyTorch",
+        "U-Net",
+        "CounTR",
+        "Gradio"
+      ],
+      "imagen": "apple-counter-user.png",
+      "url": "https://github.com/dlobosd/apple-counter",
+      "enlaceTexto": "Ver proyecto ↗",
+      "posterUrl": "/posters/Poster_DiegoLobos.pdf"
+    },
+    {
+      "nombre": "Beely",
+      "categoria": "TECNOLOGÍA DEPORTIVA · 2026 · CÓDIGO PRIVADO",
+      "descripcion": "Aplicación de escritorio para gestionar rendimiento, entrenamientos, cargas, tendencias, jugadores y análisis de partidos. Pipeline de visión computacional en Python para tracking, identidad de futbolistas y un motor experimental de eventos. Incluye autenticación y permisos por rol (RBAC).",
+      "tecnologias": [
+        "Python",
+        "TypeScript",
+        "React",
+        "Tauri",
+        "Node.js",
+        "PostgreSQL",
+        "Prisma"
+      ],
+      "url": "",
+      "estado": "En construcción"
+    },
+    {
       "nombre": "Sistema de Gestión — Supermercado Antucayen",
       "categoria": "GESTIÓN COMERCIAL · PROYECTO UNIVERSITARIO COLABORATIVO",
       "descripcion": "Sistema de escritorio con punto de venta, inventario transaccional, proveedores, facturación, OCR, reportes y permisos por rol. Desarrollado con Java, Swing/FlatLaf y MariaDB, con Maven y pruebas JUnit.",
@@ -82,37 +114,6 @@ export const perfil = {
       "enlaceTexto": "Ver proyecto ↗"
     },
     {
-      "nombre": "Beely",
-      "categoria": "TECNOLOGÍA DEPORTIVA · 2026 · CÓDIGO PRIVADO",
-      "descripcion": "Aplicación de escritorio para gestionar rendimiento, entrenamientos, cargas, tendencias, jugadores y análisis de partidos. Pipeline de visión computacional en Python para tracking, identidad de futbolistas y un motor experimental de eventos. Incluye autenticación y permisos por rol (RBAC).",
-      "tecnologias": [
-        "Python",
-        "TypeScript",
-        "React",
-        "Tauri",
-        "Node.js",
-        "PostgreSQL",
-        "Prisma"
-      ],
-      "url": "",
-      "estado": "En construcción"
-    },
-    {
-      "nombre": "Conteo de manzanas con visión computacional",
-      "categoria": "VISIÓN COMPUTACIONAL · INVESTIGACIÓN APLICADA",
-      "descripcion": "Sistema reproducible que compara modelos de conteo por mapas de densidad y un contador genérico sobre MinneApple con distintos presupuestos de anotación. Incluye un MVP para apoyar el conteo en terreno.",
-      "tecnologias": [
-        "Python",
-        "PyTorch",
-        "U-Net",
-        "CounTR",
-        "Gradio"
-      ],
-      "imagen": "apple-counter.svg",
-      "url": "https://github.com/dlobosd/apple-counter",
-      "enlaceTexto": "Ver proyecto ↗"
-    },
-    {
       "nombre": "Detector de fraude en transacciones",
       "categoria": "CIENCIA DE DATOS · CIBERSEGURIDAD FINANCIERA",
       "descripcion": "Compara reglas de negocio en SQL, Isolation Forest y Gradient Boosting sobre datos sintéticos. Con un presupuesto de revisión del 0,5 %, Gradient Boosting detecta el 94 % de las transacciones fraudulentas del mes de prueba.",
@@ -123,7 +124,7 @@ export const perfil = {
         "Scikit-learn",
         "Pandas"
       ],
-      "imagen": "fraud-detection.svg",
+      "imagen": "fraud-transactions.svg",
       "url": "https://github.com/dlobosd/detector-fraude-transacciones-",
       "enlaceTexto": "Ver proyecto ↗"
     },

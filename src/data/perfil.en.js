@@ -54,6 +54,38 @@ export const perfilEn = {
   ],
   "proyectos": [
     {
+      "nombre": "Computer Vision Apple Counter",
+      "categoria": "COMPUTER VISION · APPLIED RESEARCH",
+      "descripcion": "Reproducible system comparing density-map counting models and a general-purpose counter on MinneApple under different annotation budgets. Includes an MVP to support field apple counting.",
+      "tecnologias": [
+        "Python",
+        "PyTorch",
+        "U-Net",
+        "CounTR",
+        "Gradio"
+      ],
+      "imagen": "apple-counter-user.png",
+      "url": "https://github.com/dlobosd/apple-counter",
+      "enlaceTexto": "View project ↗",
+      "posterUrl": "/posters/apple-counter-academic-poster-en.html"
+    },
+    {
+      "nombre": "Beely",
+      "categoria": "SPORTS TECHNOLOGY · 2026 · PRIVATE SOURCE CODE",
+      "descripcion": "Desktop application for managing player performance, training, workloads, trends and match analysis. A Python computer vision pipeline handles player tracking and identity, with an experimental event engine. Includes authentication and role-based access control (RBAC).",
+      "tecnologias": [
+        "Python",
+        "TypeScript",
+        "React",
+        "Tauri",
+        "Node.js",
+        "PostgreSQL",
+        "Prisma"
+      ],
+      "url": "",
+      "estado": "Under construction"
+    },
+    {
       "nombre": "Supermercado Antucayen Management System",
       "categoria": "RETAIL MANAGEMENT · COLLABORATIVE UNIVERSITY PROJECT",
       "descripcion": "Desktop management system with a point of sale, transactional inventory, suppliers, invoicing, OCR, reports and role-based permissions. Built with Java, Swing/FlatLaf and MariaDB, using Maven and JUnit tests.",
@@ -82,37 +114,6 @@ export const perfilEn = {
       "enlaceTexto": "View project ↗"
     },
     {
-      "nombre": "Beely",
-      "categoria": "SPORTS TECHNOLOGY · 2026 · PRIVATE SOURCE CODE",
-      "descripcion": "Desktop application for managing player performance, training, workloads, trends and match analysis. A Python computer vision pipeline handles player tracking and identity, with an experimental event engine. Includes authentication and role-based access control (RBAC).",
-      "tecnologias": [
-        "Python",
-        "TypeScript",
-        "React",
-        "Tauri",
-        "Node.js",
-        "PostgreSQL",
-        "Prisma"
-      ],
-      "url": "",
-      "estado": "Under construction"
-    },
-    {
-      "nombre": "Computer Vision Apple Counter",
-      "categoria": "COMPUTER VISION · APPLIED RESEARCH",
-      "descripcion": "Reproducible system comparing density-map counting models and a general-purpose counter on MinneApple under different annotation budgets. Includes an MVP to support field apple counting.",
-      "tecnologias": [
-        "Python",
-        "PyTorch",
-        "U-Net",
-        "CounTR",
-        "Gradio"
-      ],
-      "imagen": "apple-counter.svg",
-      "url": "https://github.com/dlobosd/apple-counter",
-      "enlaceTexto": "View project ↗"
-    },
-    {
       "nombre": "Transaction Fraud Detector",
       "categoria": "DATA SCIENCE · FINANCIAL CYBERSECURITY",
       "descripcion": "Compares SQL business rules, Isolation Forest and Gradient Boosting on synthetic data. At a 0.5% review budget, Gradient Boosting catches 94% of fraudulent transactions in the test month.",
@@ -123,7 +124,7 @@ export const perfilEn = {
         "Scikit-learn",
         "Pandas"
       ],
-      "imagen": "fraud-detection.svg",
+      "imagen": "fraud-transactions.svg",
       "url": "https://github.com/dlobosd/detector-fraude-transacciones-",
       "enlaceTexto": "View project ↗"
     },
