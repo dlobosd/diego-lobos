@@ -33,3 +33,5 @@
 
 /* Keep titles aligned when a project category wraps onto two lines. */
 @media(min-width:761px){.project-body .eyebrow{min-height:3.4em}}
+
+.certification{padding:18px 0;border-bottom:1px solid var(--line)}.certification h3{margin:0 0 5px}.certification .muted{margin:0}

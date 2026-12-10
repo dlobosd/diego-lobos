@@ -98,6 +98,36 @@ export const perfil = {
       "estado": "En construcción"
     },
     {
+      "nombre": "Conteo de manzanas con visión computacional",
+      "categoria": "VISIÓN COMPUTACIONAL · INVESTIGACIÓN APLICADA",
+      "descripcion": "Sistema reproducible que compara modelos de conteo por mapas de densidad y un contador genérico sobre MinneApple con distintos presupuestos de anotación. Incluye un MVP para apoyar el conteo en terreno.",
+      "tecnologias": [
+        "Python",
+        "PyTorch",
+        "U-Net",
+        "CounTR",
+        "Gradio"
+      ],
+      "imagen": "apple-counter.svg",
+      "url": "https://github.com/dlobosd/apple-counter",
+      "enlaceTexto": "Ver proyecto ↗"
+    },
+    {
+      "nombre": "Detector de fraude en transacciones",
+      "categoria": "CIENCIA DE DATOS · CIBERSEGURIDAD FINANCIERA",
+      "descripcion": "Compara reglas de negocio en SQL, Isolation Forest y Gradient Boosting sobre datos sintéticos. Con un presupuesto de revisión del 0,5 %, Gradient Boosting detecta el 94 % de las transacciones fraudulentas del mes de prueba.",
+      "tecnologias": [
+        "Python",
+        "SQL",
+        "SQLite",
+        "Scikit-learn",
+        "Pandas"
+      ],
+      "imagen": "fraud-detection.svg",
+      "url": "https://github.com/dlobosd/detector-fraude-transacciones-",
+      "enlaceTexto": "Ver proyecto ↗"
+    },
+    {
       "nombre": "Folio",
       "categoria": "PLANTILLA GRATUITA · 2026",
       "descripcion": "Plantilla de currículum y portafolio para estudiantes y personas que quieren mostrar sus proyectos. Desarrollada con Astro, HTML, CSS y JavaScript; personalizable mediante un archivo de datos y publicable en GitHub Pages.",
@@ -126,6 +156,24 @@ export const perfil = {
       "periodo": "Pendiente de confirmar",
       "titulo": "EF SET · Resultado y certificado pendientes",
       "institucion": "Inglés avanzado: C1 autoevaluado; certificación pendiente."
+    }
+  ],
+  "certificaciones": [
+    {
+      "nombre": "Fortinet NSE 1, NSE 2 and NSE 3 — Network Security Associate",
+      "emisor": "Fortinet"
+    },
+    {
+      "nombre": "IBM SkillsBuild Cybersecurity Certificate",
+      "emisor": "IBM SkillsBuild"
+    },
+    {
+      "nombre": "Cybersecurity Fundamentals",
+      "emisor": "IBM SkillsBuild"
+    },
+    {
+      "nombre": "Blue Team Junior Analyst Pathway Bundle",
+      "emisor": "Centri"
     }
   ],
   "habilidades": [
