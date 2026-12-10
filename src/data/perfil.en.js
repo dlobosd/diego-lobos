@@ -67,7 +67,7 @@ export const perfilEn = {
       "imagen": "apple-counter-user.png",
       "url": "https://github.com/dlobosd/apple-counter",
       "enlaceTexto": "View project ↗",
-      "posterUrl": "/posters/Poster_DiegoLobos_EN.pdf"
+      "posterUrl": "/posters/Poster_DiegoLobos_EN_Supervisor.pdf"
     },
     {
       "nombre": "Beely",
