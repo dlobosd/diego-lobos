@@ -13,11 +13,11 @@ export const perfilEn = {
   "experiencia": [
     {
       "periodo": "2025",
-      "cargo": "Programming workshop support",
+      "cargo": "Coding Workshop Assistant",
       "empresa": "Universidad Andrés Bello",
-      "descripcion": "Participation in hands-on programming activities.",
+      "descripcion": "Supported hands-on coding workshop activities.",
       "etiquetas": [
-        "Programming",
+        "Coding",
         "Collaboration"
       ]
     },
